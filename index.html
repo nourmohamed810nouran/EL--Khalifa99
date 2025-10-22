@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الخليفة للتطوير العقاري</title>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      background-color: #f9f7f4;
+      color: #3b2f2f;
+      direction: rtl;
+    }
+
+    header {
+      background: linear-gradient(to right, #d4a373, #468faf);
+      color: white;
+      padding: 1rem 0;
+      text-align: center;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 90%;
+      margin: auto;
+      flex-wrap: wrap;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      margin: 0;
+    }
+
+    .lang-switch button {
+      background-color: white;
+      color: #3b2f2f;
+      border: none;
+      margin: 0 5px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .lang-switch button:hover {
+      background-color: #f1e3d3;
+    }
+
+    section {
+      padding: 2rem 0;
+    }
+
+    .intro, .contact, .map {
+      text-align: center;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+    }
+
+    .btn {
+      background-color: #468faf;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background-color: #3b708c;
+    }
+
+    .facebook { background-color: #1877f2; }
+
+    iframe {
+      width: 100%;
+      height: 350px;
+      border: none;
+      border-radius: 10px;
+      margin-top: 10px;
+    }
+
+    footer {
+      background-color: #3b2f2f;
+      color: #fff;
+      text-align: center;
+      padding: 1rem 0;
+      font-size: 0.9rem;
+    }
+
+    /* 🔸 قسم الحاسبة */
+    .calculator {
+      background-color: #fff;
+      padding: 20px;
+      margin: 30px auto;
+      width: 90%;
+      max-width: 600px;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .calculator h2 {
+      text-align: center;
+      color: #468faf;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    button {
+      background-color: #468faf;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #3b708c;
+    }
+
+    .result {
+      background-color: #f1f1f1;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 15px;
+      text-align: right;
+      font-weight: bold;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    .result strong {
+      color: #2f5d62;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>🏠 الخليفة للتطوير العقاري</h1>
+      <div class="lang-switch">
+        <button onclick="setLang('ar')">عربي</button>
+        <button onclick="setLang('en')">English</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="intro">
+    <div class="container">
+      <h2 id="headline">نطوّر لك بيت أحلامك ✨</h2>
+      <p id="description">
+        في الخليفة للتطوير العقاري بنقدّم لك أفضل المشاريع في حدائق الأهرام بمواقع مميزة وأسعار تناسب كل الميزانيات.
+      </p>
+      <p><a href="properties.html" class="btn">عرض الشقق المتاحة 🏡</a></p>
+    </div>
+  </section>
+
+  <section class="calculator">
+    <h2>📊 احسب خطة الأسعار</h2>
+
+    <label>سعر المتر (جنيه):</label>
+    <input type="number" id="pricePerMeter" placeholder="مثلاً 14000">
+
+    <label>المساحة (متر):</label>
+    <input type="number" id="area" placeholder="مثلاً 150">
+
+    <label>قيمة الخدمات (جنيه):</label>
+    <input type="number" id="services" placeholder="مثلاً 50000">
+
+    <label>عدد السنوات:</label>
+    <select id="years">
+      <option value="1">1 سنة</option>
+      <option value="2">2 سنة</option>
+      <option value="3">3 سنوات</option>
+      <option value="4">4 سنوات</option>
+    </select>
+
+    <label>نسبة المقدم:</label>
+    <select id="downPayment">
+      <option value="0.1">10%</option>
+      <option value="0.2">20%</option>
+      <option value="0.3">30%</option>
+      <option value="0.4">40%</option>
+      <option value="0.5">50%</option>
+    </select>
+
+    <label>دفعة الاستلام:</label>
+    <select id="deliveryPayment">
+      <option value="0.1">10%</option>
+      <option value="0.15">15%</option>
+      <option value="0.2">20%</option>
+      <option value="0.25">25%</option>
+      <option value="0.3">30%</option>
+    </select>
+
+    <label>نظام الدفع:</label>
+    <select id="paymentType">
+      <option value="monthly">شهري</option>
+      <option value="quarterly">ربع سنوي (كل 3 شهور)</option>
+      <option value="semiannual">نصف سنوي (كل 6 شهور)</option>
+      <option value="yearly">سنوي</option>
+    </select>
+
+    <button onclick="calculatePlan()">احسب الآن</button>
+
+    <div class="result" id="result"></div>
+  </section>
+
+  <section class="contact">
+  <div class="container">
+    <h3>تواصل معنا 📞</h3>
+    <div class="social-links">
+      <a href="https://wa.me/+0201103310270" class="btn">💬 تواصل واتساب</a>
+      <a href="https://web.facebook.com/profile.php?id=61581553066838" target="_blank" class="btn facebook">📘 صفحتنا على فيسبوك</a>
+    </div>
+  </div>
+</section>
+
+  <section class="map">
+    <div class="container">
+      <h3>📍 موقعنا</h3>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3452.392416787921!2d31.101963!3d29.970771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145839d4b14a6a91%3A0x730bd468640c3b02!2sEl%20Khalifa%20Group%20for%20Real%20Estate%20Development!5e0!3m2!1sen!2seg!4v1739199220000!5m2!1sen!2seg"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 الخليفة للتطوير العقاري – جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script>
+    function calculatePlan() {
+      const pricePerMeter = parseFloat(document.getElementById('pricePerMeter').value);
+      const area = parseFloat(document.getElementById('area').value);
+      const services = parseFloat(document.getElementById('services').value) || 0;
+      const years = parseInt(document.getElementById('years').value);
+      const downPaymentRate = parseFloat(document.getElementById('downPayment').value);
+      const deliveryRate = parseFloat(document.getElementById('deliveryPayment').value);
+      const paymentType = document.getElementById('paymentType').value;
+      const result = document.getElementById('result');
+
+      if (!pricePerMeter || !area) {
+        result.textContent = "من فضلك أدخل السعر والمساحة بشكل صحيح.";
+        return;
+      }
+
+      const totalWithoutServices = pricePerMeter * area;
+      const totalWithServices = totalWithoutServices + services;
+
+      // حسابات مبنية على الإجمالي مع الخدمات
+      const downPayment = totalWithServices * downPaymentRate;
+      const deliveryPayment = totalWithServices * deliveryRate;
+      const remaining = totalWithServices - downPayment - deliveryPayment;
+
+      let periods = 0;
+      if (paymentType === "monthly") periods = years * 12;
+      else if (paymentType === "quarterly") periods = years * 4;
+      else if (paymentType === "semiannual") periods = years * 2;
+      else if (paymentType === "yearly") periods = years;
+
+      const installment = remaining / periods;
+
+      result.innerHTML = `
+        💰 <strong>الإجمالي بدون خدمات:</strong> ${totalWithoutServices.toLocaleString()} جنيه<br>
+        🧾 <strong>قيمة الخدمات:</strong> ${services.toLocaleString()} جنيه<br>
+        💵 <strong>الإجمالي مع الخدمات:</strong> ${totalWithServices.toLocaleString()} جنيه<br><hr>
+        💳 <strong>المقدم (${(downPaymentRate * 100)}%):</strong> ${downPayment.toLocaleString()} جنيه<br>
+        🏁 <strong>دفعة الاستلام (${(deliveryRate * 100)}%):</strong> ${deliveryPayment.toLocaleString()} جنيه<br>
+        📆 <strong>مدة السداد:</strong> ${years} سنة (${periods} دفعة)<br>
+        💸 <strong>قيمة كل دفعة:</strong> ${installment.toLocaleString()} جنيه<br>
+        📅 <strong>نظام الدفع:</strong> ${document.querySelector("#paymentType option:checked").text}
+      `;
+    }
+  </script>
+</body>
+</html>

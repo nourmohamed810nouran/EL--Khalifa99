@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منطقة و | شركة الخليفة للتطوير العقاري</title>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f7f4;
+      color: #3b2f2f;
+    }
+
+    header {
+      background: linear-gradient(to right, #d4a373, #468faf);
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+      font-size: 1.4rem;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+      padding: 2rem 0;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background-color: #d4a373;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: #c18b5a;
+    }
+
+    h2 {
+      color: #468faf;
+      border-bottom: 3px solid #d4a373;
+      padding-bottom: 5px;
+      text-align: center;
+    }
+
+    /* Cards grid layout */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      cursor: pointer; /* 🔍 مهمة */
+      transition: 0.3s;
+    }
+
+    .card img:hover {
+      opacity: 0.8;
+    }
+
+    .card-content {
+      padding: 1rem;
+    }
+
+    .card-content h3 {
+      color: #468faf;
+      margin: 0 0 5px 0;
+    }
+
+    .card-content p {
+      margin: 5px 0;
+      font-size: 0.95rem;
+    }
+
+    .price {
+      color: #d4a373;
+      font-weight: bold;
+      font-size: 1.1rem;
+      margin: 8px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #468faf;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #3b708c;
+    }
+
+    footer {
+      background-color: #3b2f2f;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+
+    /* 🔥 نافذة الصورة المكبرة */
+    .popup {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .popup img {
+      max-width: 90%;
+      max-height: 85vh;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+      animation: zoomIn 0.4s ease;
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .popup span {
+      position: absolute;
+      top: 25px;
+      right: 40px;
+      color: white;
+      font-size: 40px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .popup span:hover {
+      color: #d4a373;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>🏠 منطقة و205  - شركة الخليفة للتطوير العقاري</header>
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منطقة و | شركة الخليفة للتطوير العقاري</title>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f7f4;
+      color: #3b2f2f;
+    }
+
+    header {
+      background: linear-gradient(to right, #d4a373, #468faf);
+      color: white;
+      text-align: center;
+      padding: 1.5rem 0;
+      font-size: 1.4rem;
+    }
+
+    .container {
+      width: 90%;
+      margin: auto;
+      padding: 2rem 0;
+    }
+
+    .back-btn {
+      display: inline-block;
+      background-color: #d4a373;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-bottom: 20px;
+      transition: 0.3s;
+    }
+
+    .back-btn:hover {
+      background-color: #c18b5a;
+    }
+
+    h2 {
+      color: #468faf;
+      border-bottom: 3px solid #d4a373;
+      padding-bottom: 5px;
+      text-align: center;
+    }
+
+    /* ✅ عرض الكروت بالعرض مش عمودي */
+    .cards {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      padding: 15px 0;
+    }
+
+    .cards::-webkit-scrollbar {
+      height: 10px;
+    }
+
+    .cards::-webkit-scrollbar-thumb {
+      background-color: #d4a373;
+      border-radius: 10px;
+    }
+
+    .card {
+      flex: 0 0 300px;
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      display: block;
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .card img:hover {
+      opacity: 0.85;
+    }
+
+    .card-content {
+      padding: 1rem;
+    }
+
+    .card-content h3 {
+      color: #468faf;
+      margin: 0 0 8px 0;
+    }
+
+    .card-content p {
+      margin: 5px 0;
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .price {
+      color: #d4a373;
+      font-weight: bold;
+      font-size: 1.1rem;
+      margin: 10px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #468faf;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #3b708c;
+    }
+
+    /* ✅ نافذة الصورة المكبرة */
+    .popup {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.8);
+      justify-content: center;
+      align-items: center;
+    }
+
+    .popup img {
+      max-width: 90%;
+      max-height: 85vh;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+      animation: zoomIn 0.4s ease;
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .popup span {
+      position: absolute;
+      top: 25px;
+      right: 40px;
+      color: white;
+      font-size: 40px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .popup span:hover {
+      color: #d4a373;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <a href="properties.html" class="back-btn">⬅️ الرجوع إلى قائمة المناطق</a>
+    <h2>🏙️ الشقق المتاحة في منطقة و</h2>
+
+    <!-- ✅ الكروت كلها داخل .cards -->
+    <div class="cards">
+
+      <!-- الكارت 1 -->
+      <div class="card">
+        <img src="WhatsApp Image 2025-10-16 at 02.33.36_ad26faa2.jpg" alt="شقة 113 متر" onclick="openPopup(this)">
+        <div class="card-content">
+          <h3>شقة 113 متر خلفي</h3>
+          <p>📍 الدور التالت -  الدور الرابع - نص تشطيب</p>
+          <p>🛏️ 2 غرف | 🛁 2 حمام | 🛋️ ريسبشن كبير</p>
+          <p>💰 سعر المتر 13,000<br>خدمات = 75,000 (أسانسير)<br>المقدم 30% = 463,200<br>دفعة استلام 10% = 154,400<br>التقسيط على 4 سنين<br>16 دفعة = 57,900</p>
+          <p class="price">💰 1,544,000 جنيه</p>
+         <a href="https://wa.me/+0201103310270" class="btn">تواصل واتساب</a>
+        </div>
+      </div>
+
+      <!-- الكارت 2 -->
+      <div class="card">
+        <img src="Screenshot 2025-10-16 073225.png" alt="شقة 120 متر" onclick="openPopup(this)">
+        <div class="card-content">
+          <h3>شقة 120 متر خلفي</h3>
+          <p>📍 الدور الأول - الثاني - الثالث - الرابع - نص تشطيب</p>
+          <p>🛏️ 2 غرف | 🛁 2 حمام | 🛋️ ريسبشن كبير</p>
+          <p>💰 سعر المتر 13,000<br>خدمات = 75,000<br>المقدم 30% = 490,500<br>دفعة استلام 10% = 163,500<br>التقسيط 4 سنين - 61,312.5 للدفعة</p>
+          <p class="price">💰 1,635,000 جنيه</p>
+         <a href="https://wa.me/+0201103310270" class="btn">تواصل واتساب</a>
+        </div>
+      </div>
+
+      <!-- الكارت 3 -->
+      <div class="card">
+        <img src="Screenshot 2025-10-16 073949.png" alt="شقة 121 متر" onclick="openPopup(this)">
+        <div class="card-content">
+          <h3>شقة 121 متر خلفي</h3>
+          <p>📍 الدور التاني - التالت - الرابع - نص تشطيب</p>
+          <p>🛏️ 3 غرف | 🛁 2 حمام | 🛋️ ريسبشن كبير</p>
+          <p>💰 سعر المتر 13,000<br>خدمات = 75,000<br>المقدم 30% = 494,400<br>دفعة استلام 10% = 164,800<br>16 دفعة = 61,800</p>
+          <p class="price">💰 1,648,000 جنيه</p>
+          <a href="https://wa.me/+0201103310270" class="btn">تواصل واتساب</a>
+        </div>
+      </div>
+
+      <!-- الكارت 4 -->
+      <div class="card">
+        <img src="Screenshot 2025-10-16 074824.png" alt="شقة 137 متر" onclick="openPopup(this)">
+        <div class="card-content">
+          <h3>شقة 137 متر خلفي</h3>
+          <p>📍 الدور الأول - التاني- تالت - الرابع  - نص تشطيب</p>
+          <p>🛏️ 3 غرف | 🛁 2 حمام | 🛋️ ريسبشن كبير</p>
+          <p>💰 سعر المتر 13,000<br>خدمات = 75,000<br>المقدم 30% = 556,800<br>دفعة استلام = 185,600<br>16 دفعة = 69,600</p>
+          <p class="price">💰 1,856,000 جنيه</p>
+          <a href="https://wa.me/+0201103310270" class="btn">تواصل واتساب</a>
+        </div>
+      </div>
+
+      <!-- الكارت 5 -->
+      <div class="card">
+        <img src="Screenshot 2025-10-16 080230.png" alt="شقة 132 متر" onclick="openPopup(this)">
+        <div class="card-content">
+          <h3>شقة 132 متر Gardeen خلفي</h3>
+          <p>📍 الدور الأرضي - نص تشطيب</p>
+          <p>🛏️ 3 غرف | 🛁 2 حمام | 🛋️ ريسبشن كبير</p>
+          <p>💰 سعر المتر 13,000<br>خدمات = 25,000<br>المقدم 30% = 522,300<br>دفعة استلام = 174,100<br>16 دفعة = 65,287.5</p>
+          <p class="price">💰 1,741,000 جنيه</p>
+          <a href="https://wa.me/+0201103310270" class="btn">تواصل واتساب</a>
+        </div>
+      </div>
+
+      <!-- الكارت 6 -->
+      <div class="card">
+        <img src="WhatsApp Image 2025-10-16 at 02.33.37_bbac7407.jpg" alt="شقة 107 متر" onclick="openPopup(this)">
+        <div class="card-content">
+          <h3>شقة 107 متر Gardeen خلفي</h3>
+          <p>📍 الدور الأرضي - نص تشطيب</p>
+          <p>🛏️ 2 غرف | 🛁 1 حمام | 🛋️ ريسبشن كبير</p>
+          <p>💰 سعر المتر 13,000<br>خدمات = 25,000<br>المقدم 30% = 424,800<br>دفعة استلام = 141,600<br>16 دفعة = 53,100</p>
+          <p class="price">💰 1,416,000 جنيه</p>
+         <a href="https://wa.me/+0201103310270" class="btn">تواصل واتساب</a>
+        </div>
+      </div>
+
+
+      <div class="card">
+        <img src="130و.png" alt="شقة 130 متر" onclick="openPopup(this)">
+        <div class="card-content">
+          <h3>شقة 130 متر Gardeen خلفي</h3>
+          <p>📍 الدور الأرضي - نص تشطيب</p>
+          <p>🛏️ 2 غرف | 🛁 1 حمام | 🛋️ ريسبشن كبير</p>
+          <p>💰 سعر المتر 13,000
+            <br>خدمات = 25,000
+            <br>المقدم 30% = 514,500
+            <br>دفعة استلام = 171,500
+            <br> 64,312.5 جنيه كل 3 شهور</p>
+          <p class="price">💰 1,715,000جنيه</p>
+         <a href="https://wa.me/+0201103310270" class="btn">تواصل واتساب</a>
+        </div>
+      </div>
+
+            <div class="card">
+        <img src="172و.png" alt="شقة 172 متر" onclick="openPopup(this)">
+        <div class="card-content">
+          <h3>شقة 172 متر  امامي واجهه </h3>
+          <p>📍 الدور الثاني  - نص تشطيب</p>
+          <p>🛏️ 3 غرف | 🛁 2 حمام | 🛋️ ريسبشن كبير</p>
+          <p>💰 سعر المتر 19,000
+            <br>خدمات = 75000
+            <br>المقدم 30% = 1,002,900
+            <br>دفعة استلام10% =334,300
+            <br>125,362.5 جنيه كل 3 شهور</p>
+          <p class="price">💰3,343,000 جنيه</p>
+         <a href="https://wa.me/+0201103310270" class="btn">تواصل واتساب</a>
+        </div>
+      </div>
+
+       <div class="card">
+        <img src="189و.png" alt="شقة 189 متر" onclick="openPopup(this)">
+        <div class="card-content">
+          <h3>شقة 189 متر  امامي واجهه </h3>
+          <p>📍 الدور الثاني  - نص تشطيب</p>
+          <p>🛏️ 3 غرف | 🛁 2 حمام | 🛋️ ريسبشن كبير</p>
+          <p>💰 سعر المتر 19,000
+            <br>خدمات = 75000
+            <br>المقدم 30% = 1,099,800
+            <br>دفعة استلام 10% =366,600
+            <br>137,475جنيه كل 3 شهور</p>
+          <p class="price">💰3,666,000 جنيه</p>
+         <a href="https://wa.me/+0201103310270" class="btn">تواصل واتساب</a>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+
+  <!-- ✅ نافذة الصورة المكبرة -->
+  <div class="popup" id="popup">
+    <span onclick="closePopup()">&times;</span>
+    <img id="popup-img" src="">
+  </div>
+
+  <script>
+    function openPopup(img) {
+      document.getElementById("popup").style.display = "flex";
+      document.getElementById("popup-img").src = img.src;
+    }
+
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
